@@ -1,0 +1,2 @@
+1. Jedes Issue hat nur einen Bearbeiter – Wenn du das Bedürfnis hast einem Issue mehrere Bearbeiter zuzuordnen heißt das, dass du das Issue runterbrechen musst.
+2. Ein Issue geht idealerweise gradlinig von links nach rechts – Wenn ein Issue zurückversetzt werden muss, heißt das, dass es nicht exakt genug formuliert war oder zu groß. Bevor du es zurückversetzt, brich es auf kleinere neue Issues runter, verlinke diese im alten Issue und schiebe es auf Done.
