@@ -20,3 +20,7 @@ Der Rest ist eher langweilig.
 [[Autorencamp 2017 im UPH]]
 
 [[Prinzipien für Issues]]
+
+[[offene Fragen]]
+
+[[Ideensammlung]]
