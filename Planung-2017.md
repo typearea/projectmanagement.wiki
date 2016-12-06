@@ -2,32 +2,31 @@ Das große übergeordnete Ziel ist **Monetarisierung**.
 
 Wie erreichen wir dies?
 * durch Sichtbarmachung
-** Bloggen
-** Workshops
-*** Wo kann man die Termine eintragen: Lokalkompass, Spontacts
-** Besuch von Veranstaltungen
-** Texte gestalten (Landingpages, Flugblätter, Forenstandardtext, etc)
+ * Bloggen
+ * Workshops
+  * Wo kann man die Termine eintragen: Lokalkompass, Spontacts
+ * Besuch von Veranstaltungen
+ * Texte gestalten (Landingpages, Flugblätter, Forenstandardtext, etc)
 * Förderungen
-** "Töpfe" suchen, vorbereiten
-** Startup-Wettbewerbe
-** Kulturförderung
-** Bildungsförderung
+ * "Töpfe" suchen, vorbereiten
+ * Startup-Wettbewerbe
+ * Kulturförderung
+ * Bildungsförderung
 * Kooperationen
-** Leselink, Digitur
-** Rowohlt, Carlsen
-** Verlage von (Rollen-)Spielsystemen: Daedalic
-** WAZ, Lokalkompass
-** Büchergefahr
+ * Leselink, Digitur
+ * Rowohlt, Carlsen
+ * Verlage von (Rollen-)Spielsystemen: Daedalic
+ * WAZ, Lokalkompass
+ * Büchergefahr
 * Autoren akquirieren (Owesys reaktivieren)
-** Autorenstammtische 
+ * Autorenstammtische 
 * Pub'n'Pott übernehmen
 * Gesellschaftsform recherchieren: gemeinnütziger Verein, GbR, etc.
-* 
 
 ## Veranstaltungen
 * eBookCamp München (18.02.)
 * Leipziger Buchmesse (23.03.-26.03.)
-** nur relevant, wenn Beta bis dahin fertig ist
+ * nur relevant, wenn Beta bis dahin fertig ist
 * ebookFair Berlin (Juni)
 * Sara in Helsinki (August)
 * Fantastica Oberhausen (02./03.September)
