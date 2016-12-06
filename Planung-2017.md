@@ -25,6 +25,7 @@ Wie erreichen wir dies?
 
 ## Veranstaltungen
 * eBookCamp München (18.02.)
+* LitCologne (7.3.–18.3.2017)
 * Leipziger Buchmesse (23.03.-26.03.)
  * nur relevant, wenn Beta bis dahin fertig ist
 * ebookFair Berlin (Juni)
