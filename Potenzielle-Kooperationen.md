@@ -1,4 +1,4 @@
-== Computerspielschmieden ==
+## Computerspielschmieden
 
 Es gibt einige deutsche Computerspielehersteller, die vielleicht einen Vorteil davon haben ältere Inhalte für Dembelo zur Verfügung zu stellen um z.B. Entwicklungszeiten für Fans zu überbrücken, Inhalte und Ideen zu testen oder ältere Spiele wieder ins Gespräch zu bringen ohne all zu großen Aufwand dafür zu betreiben.
 
