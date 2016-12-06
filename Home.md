@@ -26,3 +26,5 @@ Der Rest ist eher langweilig.
 [[Ideensammlung]]
 
 [[Planung 2017]]
+
+[[Potenzielle Kooperationen]]
