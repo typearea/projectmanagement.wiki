@@ -28,8 +28,8 @@ Wie erreichen wir dies?
 * Leipziger Buchmesse (23.03.-26.03.)
  * nur relevant, wenn Beta bis dahin fertig ist
 * ebookFair Berlin (Juni)
-* Sara in Helsinki (August)
-* Fantastica Oberhausen (02./03.September)
+* Sarah in Helsinki (August)
+* Phantastika Oberhausen (02./03.September)
 * Frankfurter Buchmesse (11.-15. Oktober)
 * Spiel Essen (26.-29. Oktober)
 * eBookCamp Hamburg (eventuell im November)
