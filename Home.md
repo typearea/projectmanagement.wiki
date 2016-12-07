@@ -27,4 +27,6 @@ Der Rest ist eher langweilig.
 
 [[Planung 2017]]
 
+[[Gründungswettbewerbe]]
+
 [[Potenzielle Kooperationen]]
