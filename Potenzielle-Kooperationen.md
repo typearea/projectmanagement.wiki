@@ -12,3 +12,9 @@ Dazu brauchen wir:
 * Präsentationsmappe
 * Betaversion ;-)
 * Aussagekräftige
+
+## Magazine
+
+### Berichterstattung VOR Betastart sinnvoll
+
+### Berichterstattung NACH Betastart sinnvoll
