@@ -18,3 +18,4 @@ Dazu brauchen wir:
 ### Berichterstattung VOR Betastart sinnvoll
 
 ### Berichterstattung NACH Betastart sinnvoll
+* http://www.booknerds.de/kontakt/ - Rezensionsmagazin
