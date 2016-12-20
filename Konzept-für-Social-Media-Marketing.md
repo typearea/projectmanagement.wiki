@@ -25,9 +25,8 @@ Streuen auf waszulesen@twitter und die dembelo-Facebook Seite zu haben, da visue
 **Inhalte:** Bilder von den Sitzungen und Veranstaltungen, an denen wir teilnehmen
 
 # dembelo pinterest
-**Zielgruppe:** Nicht wirklich definiert, auch eher als eigene Ideensammlung gedacht
-**Inhalte:** Bilder, die zu den Geschichten passen
-(Im Hinblick auf die aktuellen Urheberrechtsdiskussionen sollte man hier aber auch überlegen, in wie weit das überhaupt "legal" ist, da ich irgendwie bezweifle, dass sich viele Nutzer da um Urheberrechte überhaupt Gedanken gemacht haben ...)
+**Zielgruppe:** Noch nicht vorhanden
+**Chefentscheid:** Da wir eh nicht wissen wie und ob wir es nutzen können, wurde entschieden, dass wir Pinterest erst einmal **NICHT NUTZEN**.
 
 # Gattland Facebook-Seite
 —> erstmal ruhen lassen, bis es neue Gattland-Inhalte gibt
