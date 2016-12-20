@@ -1,6 +1,8 @@
 # was zu lesen twitter
 **Zielgruppe:** Autoren und Branchenmenschen
+
 **Ziel:** Networking/Kontakte knüpfen
+
 **Inhalte:**
 * dembelo Blogartikel
 * Mikroblogging zu aktuellen Entwicklungen im Team
@@ -11,21 +13,25 @@
 
 # dembelo Facebook-Seite
 **Zielgruppe:** Autoren und Branchenmenschen
+
 **Inhalte:**
 * dembelo Blogartikel
 * Mikroblogging zu aktuellen Entwicklungen im Team (ähnliche Inhalte wie bei twitter, nur leicht umfangreicher und mit Diskussionsansatz, wenn es passt)
 
 # dembelo Facebook-Gruppe
 **Zielgruppe:** Autoren
+
 **Inhalte:** Hinweise auf unsere neuen Veranstaltungen; Rückblicke auf vergangene Veranstaltungen
 
 # dembelo instagram
 **Zielgruppe:** Autoren und Branchenmenschen (Hauptsächlich geht es aber darum, Bilder zum
 Streuen auf waszulesen@twitter und die dembelo-Facebook Seite zu haben, da visuelle Inhalte mehr ins Auge stechen als reine Links/Textbeiträge)
+
 **Inhalte:** Bilder von den Sitzungen und Veranstaltungen, an denen wir teilnehmen
 
 # dembelo pinterest
 **Zielgruppe:** Noch nicht vorhanden
+
 **Chefentscheid:** Da wir eh nicht wissen wie und ob wir es nutzen können, wurde entschieden, dass wir Pinterest erst einmal **NICHT NUTZEN**.
 
 # Gattland Facebook-Seite
