@@ -1,3 +1,17 @@
+# 0 Unsere Prämissen
+
+* Das Lesen auf einem Smartphone unterscheidet sich grundlegend vom Lesen eines Buches, weil ...
+** dass Lesen auf dem Smartphone in der Regel zeitlich begrenzter ist
+** sich auf Smartphones Apps wie Facebook, Twitter und von Newsmagazinen stärker verbreitet haben als Leseapps für Bücher.
+** die Nutzergruppen von Büchern und von Smartphones stark differenzieren. 
+* Menschen neigen zu seriellen Inhalten, weil ...
+** wir Gewohnheitstiere sind.
+** sich Bücher, Filme, Streaming- und Webangebote in den letzten Jahren extrem zur Serie hin entwickelt haben.
+** Fanfiction ein typisches Webphänomen sind.
+* Autoren in der Lage sind kollektiv, organisiert und unter Zeitdruck an einem literarischen Inhalt zu arbeiten ohne, dass die Kreativität oder Qualität flöten geht, weil ...
+** wir sie dafür bezahlen?
+** ...
+
 # 1 Unser Ziel
 
 ## Unsere Mission
