@@ -12,7 +12,7 @@
  * Fanfiction ein typisches Webphänomen sind.
 * Autoren in der Lage sind kollektiv, organisiert und unter Zeitdruck an einem literarischen Inhalt zu arbeiten ohne, dass die Kreativität oder Qualität flöten geht, weil ...
  * wir sie dafür bezahlen?
- * ...
+ * es gibt auch andere die das Können, aus dem bereich Film und Computerspiel, nur sind die teurer
 
 # 1 Unser Ziel
 
