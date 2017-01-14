@@ -24,7 +24,7 @@ Noch vorgeschlagen:
 * Exposé und Klappentext
 
 ## Benötigtes Material
-* Namensschilder, vielleicht wirklich besser welche zum Aufkleben mit vorgedrucktem Autorencamp
+* Namensschilder, vielleicht wirklich besser welche zum Aufkleben mit vorgedrucktem Autorencamp – 200 Stück ca. 25€ zum selbst bedrucken: http://www.staples.de/selbstklebende-namensetiketten/cbs/9193228.html?Effort_Code=OL&Find_Number=9193228&exteffort=OL&price=incvat&cm_mmc=SEM_PLA-_-google-_-feedgoogle&gclid=CNW6yp-qwdECFRG6GwodN_0AKg&gclsrc=aw.ds
 * ein großes Plakat für den Flur
 * 2 Rollen Papier von IKEA
 * Flizstifte
