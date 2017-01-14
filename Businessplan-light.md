@@ -1,9 +1,9 @@
 # 0 Unsere Prämissen
 
-* Das Lesen auf einem Smartphone unterscheidet sich grundlegend vom Lesen eines Buches, weil ...
+* Leute wollen auf Smartphones kürzere Einheiten haben die größeres ergeben, weil ...
  * dass Lesen auf dem Smartphone in der Regel zeitlich begrenzter ist
-  * Beispiel: Duolingo.com Kurze Lernlektionen von wenigen Minuten für zwischendurch, die irgendwann ein ganzes ergeben.
- * sich auf Smartphones Apps wie Facebook, Twitter und von Newsmagazinen stärker verbreitet haben als Leseapps für Bücher.
+ * Es gibt so funktionierende Beispiele: Duolingo.com – Kurze Lernlektionen von wenigen Minuten für zwischendurch, die irgendwann ein ganzes ergeben.
+ * sich auf Smartphones Apps wie Facebook (1-5 Milliarden Downloads), Twitter (500 Mil - 1 Miliarde Downloads) und von Newsmagazinen stärker verbreitet haben als Leseapps für Bücher wie Kindle (100 Mil - 500 Mil), Kobo und FBReader (10 Mil - 50 Mil.), Skoobe (500.000 bis 1 Mil.).
  * die Nutzergruppen von Büchern und von Smartphones stark differenzieren. 
 * Menschen neigen zu seriellen Inhalten, weil ...
  * wir Gewohnheitstiere sind.
