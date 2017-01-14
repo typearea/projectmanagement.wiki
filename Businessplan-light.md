@@ -2,6 +2,7 @@
 
 * Das Lesen auf einem Smartphone unterscheidet sich grundlegend vom Lesen eines Buches, weil ...
  * dass Lesen auf dem Smartphone in der Regel zeitlich begrenzter ist
+  * Beispiel: Duolingo.com Kurze Lernlektionen von wenigen Minuten für zwischendurch, die irgendwann ein ganzes ergeben.
  * sich auf Smartphones Apps wie Facebook, Twitter und von Newsmagazinen stärker verbreitet haben als Leseapps für Bücher.
  * die Nutzergruppen von Büchern und von Smartphones stark differenzieren. 
 * Menschen neigen zu seriellen Inhalten, weil ...
