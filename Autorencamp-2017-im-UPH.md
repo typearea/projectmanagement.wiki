@@ -23,6 +23,16 @@ Noch vorgeschlagen:
 * Charakterausarbeitung
 * Exposé und Klappentext
 
+## Benötigtes Material
+* Namensschilder, vielleicht wirklich besser welche zum Aufkleben mit vorgedrucktem Autorencamp
+* ein großes Plakat für den Flur
+* 2 Rollen Papier von IKEA
+* Flizstifte
+* Kugelschreiber (Müssen keine mit Aufdruck sein, weil die doch arg teuer sind)
+* Blöcke mit Aufdruck (Da kann der Spender auch groß drauf)
+
+
+
 ## Aufbau der Räume
 
 ### Kaminzimmer
