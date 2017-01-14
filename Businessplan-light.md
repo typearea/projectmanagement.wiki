@@ -7,6 +7,7 @@
  * die Nutzergruppen von Büchern und von Smartphones stark differenzieren. 
 * Menschen neigen zu seriellen Inhalten, weil ...
  * wir Gewohnheitstiere sind.
+ * Suchprozesse und Auswahlkriterien sind im Digitalen schwierig, weil enorm großes Angebot und keine "Beratung". Vergleiche Büchergefahrpodcast
  * sich Bücher, Filme, Streaming- und Webangebote in den letzten Jahren extrem zur Serie hin entwickelt haben.
  * Fanfiction ein typisches Webphänomen sind.
 * Autoren in der Lage sind kollektiv, organisiert und unter Zeitdruck an einem literarischen Inhalt zu arbeiten ohne, dass die Kreativität oder Qualität flöten geht, weil ...
