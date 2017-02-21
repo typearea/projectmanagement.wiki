@@ -46,3 +46,18 @@ Wie erreichen wir dies?
 * 19.03. - "Freies Schreiben und Ideenfindung ist nicht schwer"
 * 29.04. - Autoren-BarCamp
 * ...
+
+## Zielsetzung 2017: Inhalte & Umsetzung
+* Bis März
+ * Einheitliches Medienbild —> Landing Page
+ * Klick-Demo von Dembelo für Webseite => Cluster Tutorial anlegen => nächsten Dienstag
+ * Aktiver Blog
+* März: Sherlock Holmes Ausschreibung —> Einsendeschluss 01.10.2017
+ * Auswertung der Sherlock Holmes Ausschreibung bis 01.01.2018
+ * Verträge der Sherlock Holmes Ausschreibung bis 01.02.2018 —> Schriftliche Lizenzvereinbarung
+* Bis zum Autorencamp, April 2017: Geschlossene Beta starten
+* Juni: Horror Ausschreibung —> Einsendeschluss 01.12.2017 (ca. 3 Monate Auswertung)
+* September: Dritte Cluster Ausschreibung (Sozialkritisch/Beziehung - Liebesgeschichten)
+* Oktober: Offene Beta starten
+* Bis Ende 2017 neue Szenarien in Owesys einpflegen
+* März 2017: Start des Sherlock Holmes Clusters; Start des Gay Romance Clusters
