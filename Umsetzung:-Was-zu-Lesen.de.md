@@ -1,0 +1,1 @@
+Gewähltes Farbschema: http://www.colourlovers.com/palette/1970450/Illustrated_Man
