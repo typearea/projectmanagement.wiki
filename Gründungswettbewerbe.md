@@ -17,3 +17,7 @@ http://www.wirtschaftsfoerderung-dortmund.de/gruendung/gruenderinnenzentrum/
 ** Kapitalbeteiligungsgesellschaften
 * http://deutscher-literaturfonds.de
 * https://www.essen.de/kultur_und_bildung/kulturbuero/kulturfoerderung/f_rderung_der_zentralen_und_bezirklichen_kulturarbeit.de.html
+
+
+http://www.regionalekulturpolitiknrw.de/start/ 
+http://www.proruhrgebiet.de/ 
