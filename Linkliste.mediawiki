@@ -1,8 +1,9 @@
-## Wo unsere Veranstaltungen beworben werden können
+== Wo unsere Veranstaltungen beworben werden können ==
 * UpH (Mailingliste, Webseite)
 * Social Media
 ** Facebook
 ** Twitter
+** Xing
 * Lokalpresse
 ** Lokalkompass
 ** Waz/derwesten
