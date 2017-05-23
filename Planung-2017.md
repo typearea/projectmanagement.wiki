@@ -57,7 +57,10 @@ Wie erreichen wir dies?
  * Verträge der Sherlock Holmes Ausschreibung bis 01.02.2018 —> Schriftliche Lizenzvereinbarung
 * Bis zum Autorencamp, April 2017: Geschlossene Beta starten
 * Juni: Horror Ausschreibung —> Einsendeschluss 01.12.2017 (ca. 3 Monate Auswertung)
-* September: Dritte Cluster Ausschreibung (Sozialkritisch/Beziehung - Liebesgeschichten)
+* September: Regency Cluster Ausschreibung (Sozialkritisch/Beziehung/Liebesgeschichten) -> Einsendeschluss 01.03.2018
 * Oktober: Offene Beta starten
 * Bis Ende 2017 neue Szenarien in Owesys einpflegen
-* März 2017: Start des Sherlock Holmes Clusters; Start des Gay Romance Clusters
+* März 2018: Start des Sherlock Holmes Clusters
+* Juni 2018: Start des Horror Clusters
+* August 2018: Start des Regency Clusters
+* Oktober 2018: Start des Gay Romance Clusters
