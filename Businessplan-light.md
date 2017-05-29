@@ -16,7 +16,7 @@
 * Das Leser für freie Inhalte trotzdem zahlen
 * Das Leser Inhalte vorfinanzieren
  * Beispiel: https://100fans.de, http://kladdebuchverlag.de/
- * 
+ * [[Milchmädchenrechnung]]
 
 # 1 Unser Ziel
 
