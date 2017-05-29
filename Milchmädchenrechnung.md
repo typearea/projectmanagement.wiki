@@ -1,0 +1,25 @@
+Dieser Artikel beinhaltet eine kleine Annäherung an das wirtschaftliche Potential von waszulesen.de. Die Zahlen sind zum jetzigen Zeitpunkt alle nicht belastbar.
+
+Laut einer [Studie](http://www.serviceplan.com/de/presse-detail/pendler.html) gibt es 13.000.000 Menschen, die mit dem ÖPNV unterwegs sind - Pendler, Studenten, etc. Davon lesen 52% Nachrichten auf ihrem Smartphone, also ca. 6,5 Millionen.
+
+Erklären wir nun als Annahme von diesen 6,5 Millionen 1% zu unseren Kunden, dann wären dies 65.000 Menschen. Wenn diese 65.000 Menschen monatlich 5€ für wzl ausgeben würden, dann macht das 325.000€ im Monat, also 3.900.000€ pro Jahr.
+Dabei ist in dieser Rechnung erstmal uninteressant, ob die 5€ über ein Abo, oder über Crowdfunding einzelner Finanzierungsknoten zustande kommen.
+5€/Monat liegt unterhalb dessen, was man derzeit von monatlichen Abos (Netflix, Spotify, etc.) gewöhnt ist.
+5€ im Monat ergeben sich interessanterweise auch ungefähr aus folgender Rechnung.
+1 Textknoten für 0,10€ pro Fahrt, zwei Fahrten pro Tag, 5 Tage die Woche, 4,5 Wochen im Monat.
+
+Nehmen wir weiter an, dass ein Autor 80.000€ Gehalt im Jahr kostet, könnte man mit 4 Millionen Euro 50 Autoren beschäftigen.
+Wenn ein Autor im Monat 2 Textknoten ohne Konzeption, sowie 6 Textknoten mit Konzeption fertigstellen kann, macht dies bei 50 Autoren 400 Textknoten im Monat, d.h. 4800 Textknoten im Jahr.
+4800 Textknoten sind 12 Ebenen in einem Cluster bei jeweils fortführenden Textknoten ohne (!) Ausdünnung.
+@todo: 4800 Textknoten * Ausdünnungsfaktor x = y notwendige Ebenen im Jahr
+
+12 Ebenen sind jedoch nicht genug, um die Leser mit ausreichend Stoff zu versorgen.
+In obiger Rechnung (1 Textknoten pro Fahrt, etc.) liest ein Kunde 45 Textknoten pro Monat, was gleichbedeutend ist mit 45 Ebenen, sofern er linear weiterliest. Das sind 540 Ebenen im Jahr.
+
+Diese Lücke muss einerseits durch ein Ausdünnen des Ebenenbaums geschlossen werden:
+* Pfade können wieder zusammengeführt werden
+* Knoten können (leicht abgewandelt) wiederverwendet werden
+* Pfade laufen aus und werden nicht weitergeschrieben
+
+Andererseits wird der Leser nicht ewig in einem Strang linear in vorderster Front weiterlesen. Nach einer gewissen Zeit kann der Leser einen neuen Strang zu lesen beginnen.
+
