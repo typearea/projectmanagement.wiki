@@ -13,14 +13,14 @@
 # Konkrete Ziele bis Ende Juli
 * vier Blogartikel
 * zwei Textknoten
-* Roman zum Einstieg in einen Cluster
+* Roman zum Einstieg in einen Cluster 
 * Planung Autorencamp 2018
 * Tina: Workshop "Stil" (-> Autorenkontakte pflegen)
 * Dahlia: Workshop "Figuren entwickeln" (-> Autorenkontakte pflegen)
 
 # Schritte dorthin
 * Michael: Ausschreibungsseite für Techniker - was wir wollen und was wir bieten
-* Indigo und Tina: Konzeption & Schreiben der Roman-Challenge
+* Indigo und Tina: Konzeption & Schreiben der Roman-Challenge (8.7./9.7.)
 * Dahlia: Abnahme-Kriterien der Roman-Challenge
 * Planungstag Autorencamp: 04.07.17
 * Kathi: Businessplan durchgehen
