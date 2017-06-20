@@ -27,10 +27,13 @@ Zusammengenommen hätten wir 23 Lektoren und 69 Autoren in Vollzeit, die im Jahr
 12 Ebenen sind jedoch nicht genug, um die Leser mit ausreichend Stoff zu versorgen.
 In obiger Rechnung (1 Textknoten pro Fahrt, etc.) liest ein Kunde 45 Textknoten pro Monat, was gleichbedeutend ist mit 45 Ebenen, sofern er linear weiterliest. Das sind 540 Ebenen im Jahr.
 
+## Ausdünnung
 Diese Lücke muss einerseits durch ein Ausdünnen des Ebenenbaums geschlossen werden:
 * Pfade können wieder zusammengeführt werden
 * Knoten können (leicht abgewandelt) wiederverwendet werden
 * Pfade laufen aus und werden nicht weitergeschrieben
-* Es kann auf andere Startknoten verlinkt werden
+* Es kann auf andere Startknoten verlinkt werden, die weiter zurückliegen
+
+Bei 13 Ebenen, die wir nach obiger Rechnung produzieren können und 540 Ebenen, die wir in einem Binärbaum benötigen, bedeutet dies eine notwendige Ausdünnung von 98%.
 
 Andererseits wird der Leser nicht ewig in einem Strang linear in vorderster Front weiterlesen. Nach einer gewissen Zeit kann der Leser einen neuen Strang zu lesen beginnen.
