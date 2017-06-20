@@ -60,7 +60,9 @@ Wie erreichen wir dies?
 * September: Regency Cluster Ausschreibung (Sozialkritisch/Beziehung/Liebesgeschichten) -> Einsendeschluss 01.03.2018
 * Oktober: Offene Beta starten
 * Bis Ende 2017 neue Szenarien in Owesys einpflegen
-* März 2018: Start des Sherlock Holmes Clusters
+* März 2018:
+  * Start des Sherlock Holmes Clusters 
+  * Start des Super-WG Clusters
 * Juni 2018: Start des Horror Clusters
 * August 2018: Start des Regency Clusters
 * Oktober 2018: Start des Gay Romance Clusters
