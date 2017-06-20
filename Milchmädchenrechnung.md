@@ -17,10 +17,10 @@ Wenn ein Autor im Jahr 120 Knoten schreibt (46 Arbeistwochen * 40 Wochenstunden 
 Wir müssen nicht nur festangestellte Autoren in Vollzeit einkalkulieren, sondern auch festangestellte Lektoren. Wenn wir davon ausgehen, dass ein Lektor in der Stunde 3 Normseiten lektoriert (vgl. http://www.professionelles-lektorat.de/lektorat-stunden-honorar.html, qualiätsbewusst und mittelmäßiger Text), bräuchte er für einen Knoten ca. 4 Stunden, wenn wir von einer Durchschnittslänge von 12 Normseiten ausgehen (10 ist Minimum, 14 Maximum). In einer Woche sollte er so bis zu 10 Knoten schaffen, im Jahr 460 (46 Arbeitswochen, da 6 Wochen Urlaub).
 Ein Lektor könnte somit ca. 3 Autoren betreuen, wenn noch ein zusätzlicher Korrekturvorgang anfällt.
 
-Zusammengenommen hätten wir 23 Lektoren und 69 Autoren in Vollzeit, die im Jahr 8280 Knoten produzieren.
-
-4800 Textknoten sind 12 Ebenen in einem Cluster bei jeweils fortführenden Textknoten ohne (!) Ausdünnung.
+Zusammengenommen hätten wir 23 Lektoren und 69 Autoren in Vollzeit, die im Jahr 8280 Knoten produzieren. Das sind ca. 13 Ebenen in einem Cluster bei jeweils fortführenden Textknoten ohne (!) Ausdünnung.
 @todo: 4800 Textknoten * Ausdünnungsfaktor x = y notwendige Ebenen im Jahr
+
+(2^h-1 = Anzahl der Knoten; h ist Ebenenzahl)
 
 ## Ungleichgewicht von Angebot und Nachfrage
 
