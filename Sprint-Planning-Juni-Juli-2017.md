@@ -4,7 +4,7 @@
   * Dazu zählen Inhaltsprojekte, Gemeinsamer Schreibtag, Lesungen, Workshops
   * bestehende Kontakte
      * Mischa (Krimi-Stammtisch)
-     * Sabrina, Stella und Marie (Superhelden-Cluster)
+     * Sabrina und Stella (Superhelden-Cluster)
      * Sophia (Lesungen im Video-Studio)
      * Kathrin Schrocke (Romantik?)
 * Etablierung in den verschiedenen Social Media Kanälen (Blog, Vlog, Webseite)
