@@ -66,3 +66,58 @@ Wie erreichen wir dies?
 * Juni 2018: Start des Horror Clusters
 * August 2018: Start des Regency Clusters
 * Oktober 2018: Start des Gay Romance Clusters
+
+***
+## Entwurf eines Zeitplans bis zum WasZuLesen.de Launch
+### Juli 2017
+* 23.07.2017: Workshop: Figuren entwickeln
+* Planung Autorencamp
+* Erstellung des Businessplans
+### August 2017
+* 27.08.2017: Workshop: Einstieg ins Plotten
+* Planung des Schreibmonats September
+### September 2017
+* 24.09.2017: Workshop: Szenenaufbau und Dramaturgie
+* Schreibmonat
+  * Ein Roman an einem Wochenende (Tina, Kathi, Indigo, Dahlia --> ca. 18 Knoten)
+  * neuer Coming of Age/Romance/YA Cluster (Dahlia --> ca. 20 Knoten)
+  * Gattland Texte (Tina, Kathi, Indigo --> ca. 4 Knoten)
+  * Super-WG (Sabrina und Stella, 2 x ca. 10 Knoten)
+### Oktober 2017
+* 11.10-15.10 - FBM (Dahlia verteilt Flyer, evtl. Slot)
+* Launch eines waszulesen-Blogs mit Hintergründen zu den Geschichten, Schnipseln und Links zum Volltext auf waszulesen.de; Twitter-Accounts für Figuren; Lesungen im Videostudio
+* 11.10 - Launch des ersten Knotens des Wochenend-Romans -> ein neuer Knoten an jedem Messetag
+* Danach Mo – Mi – Fr je ein neuer Knoten bis zu LBM 18
+  * Mo - Gattland Cluster (FF.de Texte, neue Texte); Märchencluster (neuer Cluster von Dahlia ab Januar)
+  * Mi - Comig of Age/Romance/YA
+  * Fr - Wochenend-Roman
+    * 22 Wochen = 66 Texte!
+* Anmeldung Autorencamp starten
+* Kulturförderung fürs Krimicluster
+* Beginn der Auswertung der Ausschreibungen
+### November 2017
+* 01.11.17: NaNoWriMo Kickoff
+* Schreibmonat
+  * Dahlia und Tina (ggfs. Indigo und Kathi) schreiben neue Knoten für die laufenden Cluster; die wir-machen-druck Ausschreibung oder eventuell auch neue Cluster
+* Beginn der Auswertung der Ausschreibungen
+### Dezember 2017
+* Weitere Auswertung der Ausschreibungen 
+* Lektorat der Super-WG Kurzromane  
+### Januar 2018
+* Gründung Dembelo/waszulesen
+* Verträge Super-WG und Ausschreibungen
+* Dahlia, Tina, Kathi und Indigo schreiben zusammen 15 neue Knoten
+### Februar 2018
+* Ausschreibung und Lektorat der Ausschreibungstexte
+* Lektorat der Super-WG-Knoten
+* Dahlia, Tina, Kathi und Indigo schreiben zusammen 15 neue Knoten
+### März 2018
+* 15.03.-18.03.17 - LBM
+* Launch der Plus-Mitgliedschaft 
+* Start des Sherlock Holmes Clusters
+* Start des Super-WG-Clusters
+* Dahlia, Tina, Kathi und Indigo schreiben zusammen 15 neue Knoten
+==> Stand (im Idealfall): 94+X Textknoten, aufgeteilt auf Wochenend-Roman, Coming of Age/Romance/YA, Gattland, Märchen, Sherlock Holmes, Super-WG
+### April 2018
+* 28.04.2018 - Autorencamp 2018
+* Dahlia, Tina, Kathi und Indigo schreiben zusammen 15 neue Knoten
