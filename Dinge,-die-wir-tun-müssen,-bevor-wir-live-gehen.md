@@ -1,4 +1,4 @@
-##Bis zum Beta-Launch zur FBM 2018
+## Bis zum Beta-Launch zur FBM 2018
 * Farbschema der Installation an Farbschema dembelo.de anpassen
 * Blog für waszulesen.de (vom Design her ein Klon von dembelo.de, aber mit weniger statischen Seiten)
 * Flyer-Design für die FBM
@@ -14,11 +14,11 @@
 * Facebook Gruppe: Design aktualisieren und freischalten.
 * Instagram für Fanart etc.
 
-##Bis zur Gründung
+## Bis zur Gründung
 * Business-Plan
 * Gesellschafterverträge
 * Musterverträge für Autoren
 
-##Bis zum Launch zu LBM 2018
+## Bis zum Launch zu LBM 2018
 * Bezahlungsmöglichkeiten von Plus Accounts (Later Pay, Paypal)
 * Bugs beheben
