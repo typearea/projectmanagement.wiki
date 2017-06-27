@@ -36,6 +36,9 @@ Der Rest ist eher langweilig.
 ***
 ## Planung
 [[Planung 2017]]
+
 [[Sprint Planning Mai 2017]]
+
 [[Sprint Planning Juni Juli 2017]]
+
 [[Planung August und September 2017]]
