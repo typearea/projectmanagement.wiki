@@ -25,8 +25,6 @@ Der Rest ist eher langweilig.
 
 [[Ideensammlung]]
 
-[[Planung 2017]]
-
 [[Gründungswettbewerbe]]
 
 [[Potenzielle Kooperationen]]
@@ -34,3 +32,10 @@ Der Rest ist eher langweilig.
 [[Linkliste]]
 
 [[Inhaltsprojekte]]
+
+***
+## Planung
+[[Planung 2017]]
+[[Sprint Planning Mai 2017]]
+[[Sprint Planning Juni Juli 2017]]
+[[Planung August und September 2017]]
