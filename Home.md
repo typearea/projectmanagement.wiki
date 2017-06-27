@@ -42,3 +42,5 @@ Der Rest ist eher langweilig.
 [[Sprint Planning Juni Juli 2017]]
 
 [[Planung August und September 2017]]
+
+[[Dinge, die wir tun müssen, bevor wir live gehen]]
